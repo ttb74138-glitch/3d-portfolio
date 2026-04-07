@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuristic Portfolio | 2026 Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Inter:wght@300;400;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Floating Cart Bag -->
+    <div id="cart-bag" class="cart-bag glass" data-magnetic>
+        <span class="bag-icon">🛒</span>
+        <span id="cart-count">0</span>
+    </div>
+
+    <nav id="main-nav">
+        <a href="#hero" data-t="nav_start">Start</a>
+        <a href="#about" data-t="nav_about">About</a>
+        <a href="#store" data-t="nav_store">Store</a>
+        <a href="#projects" data-t="nav_work">Work</a>
+        <a href="#contact" data-t="nav_contact">Contact</a>
+        <button id="lang-toggle" class="lang-btn">EN</button>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-tag" data-t="hero_tag">FUTURE IS NOW</div>
+            <h1 id="hero-title" data-t="hero_title">CREATING <br> <span>DIGITAL</span> <br> REALITY.</h1>
+            <p class="hero-desc" data-t="hero_desc">Fullstack Developer & 3D Designer pushing the boundaries of web experiences.</p>
+        </section>
+
+        <!-- AI Showcase Section -->
+        <section id="ai-showcase" class="ai-showcase">
+            <h2 class="hero-tag" data-t="ai_tag">01. AI VISION</h2>
+            <div class="ai-container glass" data-magnetic>
+                <div class="ai-img-reveal">
+                    <img src="ai_vision.png" alt="AI Masterpiece" id="ai-img">
+                </div>
+                <div class="ai-content">
+                    <h3 data-t="ai_title">SUN'IY INTELLEKT SAN'ATI</h3>
+                    <p data-t="ai_desc">Kelajak tasavvuri va mantiqning uyg'unligi — sun'iy intellekt orqali yaratilgan raqamli san'at asari.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Digital Store Section -->
+        <section id="store" class="store">
+            <h2 class="hero-tag" data-t="store_tag">03. DIGITAL STORE</h2>
+            <div class="store-grid">
+                <div class="product-card glass" data-magnetic>
+                    <div class="product-3d" id="p3d-1"></div>
+                    <div class="product-info">
+                        <h3 data-t="store_p1">AI PROMPTS</h3>
+                        <p class="price">$29</p>
+                        <button class="add-to-cart" data-id="1" data-name="AI Prompts" data-price="29" data-t="add_to_cart">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card glass" data-magnetic>
+                    <div class="product-3d" id="p3d-2"></div>
+                    <div class="product-info">
+                        <h3 data-t="store_p2">3D ASSETS</h3>
+                        <p class="price">$49</p>
+                        <button class="add-to-cart" data-id="2" data-name="3D Assets" data-price="49" data-t="add_to_cart">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card glass" data-magnetic>
+                    <div class="product-3d" id="p3d-3"></div>
+                    <div class="product-info">
+                        <h3 data-t="store_p3">PREMIUM UI</h3>
+                        <p class="price">$19</p>
+                        <button class="add-to-cart" data-id="3" data-name="Premium UI" data-price="19" data-t="add_to_cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="about-grid">
+                <div class="about-img-wrap">
+                    <img src="https://i.pinimg.com/736x/8e/af/07/8eaf0782e4f04c633a61bb8b66802e93.jpg" alt="About Image" class="about-img">
+                </div>
+                <div class="about-text">
+                    <h2 data-t="about_title">01. <br> MEN HAQIMDA</h2>
+                    <p data-t="about_p1">Men kreativ dizayn va mukammal kodlashni birlashtiruvchi dasturchiman. Har bir loyiha men uchun yangi bir olam va muammo yechimi.</p>
+                    <p data-t="about_p2">Kelajak texnologiyalarini bugundan yaratish — mening asosiy maqsadim.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <h2 class="hero-tag" data-t="projects_tag">02. WORK</h2>
+            <div class="project-list">
+                <div class="project-item" data-magnetic>
+                    <div class="project-num">/01</div>
+                    <div class="project-title" data-t="p1_title">AI VISION</div>
+                    <div class="project-tags">WEBGL / REACT / GSAP</div>
+                </div>
+                <div class="project-item" data-magnetic>
+                    <div class="project-num">/02</div>
+                    <div class="project-title" data-t="p2_title">ECOMMERCE 3D</div>
+                    <div class="project-tags">THREE.JS / NODE.JS</div>
+                </div>
+                <div class="project-item" data-magnetic>
+                    <div class="project-num">/03</div>
+                    <div class="project-title" data-t="p3_title">CYBER APP</div>
+                    <div class="project-tags">UI/UX / NEXT.JS</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <h2 class="contact-hero" data-t="contact_hero">LET'S TALK.</h2>
+            <div class="contact-links">
+                <a href="https://t.me/username" target="_blank" class="contact-link" data-t="link_telegram">TELEGRAM</a>
+                <a href="https://instagram.com/username" target="_blank" class="contact-link" data-t="link_instagram">INSTAGRAM</a>
+                <a href="mailto:hello@example.com" class="contact-link" data-t="link_email">EMAIL</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
